@@ -1,10 +1,6 @@
 [ [Next >](tutorial-2.html "Displaying Reports and Executing Commands") ] [ [Up](tutorial.html "Table of Contents") ]
 
-# Command Line Parser Tutorial
-
-_Document Version_: 1.0 (Sun 28 May 2017 23:01:36 EEST)
-
-Command Line Parser (**clparser**) comes in two flavors: **argp** and **free-style**. The **argp** interface is a front-end to **argp**, which is compliant with the **GNU standard command line format**. The free-style interface (FSI) concentrates on simplicity and efficiency, without caring about GNU compliance. Conversion from one style to the other is not hard. We start our tutorials with the FSI.
+The Command Line Parser (**clparser**) comes in two flavors: **argp** and **free-style**. The **argp** interface is a front-end to **argp**, which is compliant with the **GNU standard command line format**. The free-style interface (FSI) concentrates on simplicity and efficiency, without caring about GNU compliance. Conversion from one style to the other is not hard. We start our tutorials with the FSI.
 
 ## PART I: Free-Style Argument Handling
 
