@@ -4,7 +4,7 @@ Welcome to the clparser wiki!
 
 ## PART I: Free-Style Argument Handling
 
-### [1. Command Line Specification of Basic Types](tutorial-1.html)
+### [1. Command Line Specification of Basic Types](https://github.com/faliagas/clparser/wiki/Command-Line-Specification-of-Basic-Types)
 ### [2. Displaying Reports and Executing Commands](tutorial-2.html)
 ### [3. Selections - Mutually Exclusive Options - Aliases](tutorial-3.html)
 ### [4. Sources and Data Validation](tutorial-4.html)
