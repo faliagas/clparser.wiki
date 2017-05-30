@@ -10,9 +10,9 @@ The Command Line Parser (**clparser**) comes in two flavors: **argp** and **free
 ### [4. Sources and Data Validation](4.-Sources-and-Data-Validation)
 ### [5. Customization and Advanced Techniques](5.-Customization-and-Advanced-Techniques)
 
-## PART II: Argp Interface
+## PART II: [Argp Interface](5a.-PART-II.-The-Argp-Interface)
 
-### [6. Command line specification of basic types](6.-Argp-Interface:-Basic-Types)
+### [6. Command line specification of basic types](6.-Basic-Types-(Argp))
 ### [7. Displaying Information and Executing Commands](7.-Displaying-Information-and-Executing-Commands-(Argp))
 ### [8. Selections and Aliases](8.-Selections-and-Aliases-(Argp))
 ### [9. Advanced Help Topics](9.-Advanced-Argp-Help-Topics)
